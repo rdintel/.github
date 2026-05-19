@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" role="img" aria-label="rdintel">
+  <title>rdintel — wordmark on dark</title>
+  <rect width="200" height="60" fill="#0b0d11"/>
+  <g transform="translate(8 16)">
+    <path d="M7 19l5-5-5-5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="14" y1="19" x2="21" y2="19" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="44" y="40" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="26" letter-spacing="-1" fill="#f3f4f6">rdintel</text>
+</svg>
