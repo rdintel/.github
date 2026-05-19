@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rdintel/.github/main/profile/logo-wordmark-on-dark.svg">
-    <img alt="rdintel" src="https://raw.githubusercontent.com/rdintel/.github/main/profile/logo-wordmark.svg" width="320">
-  </picture>
+  <img alt="rdintel" src="https://raw.githubusercontent.com/rdintel/.github/main/profile/avatar-256.png" width="128">
 </p>
 
 <p align="center">
@@ -113,7 +110,12 @@ Product inventory and exposure tracking — know which of the things you run are
 
 48 tools. Drop it into your agent. Works with Claude Desktop, Cursor, Windsurf, and any MCP-compatible client over stdio.
 
-→ [MCP setup guide](https://rdintel.com/mcp/)
+```sh
+pipx install rdintel-mcp
+export RDINTEL_API_KEY="your-key"
+```
+
+→ [github.com/rdintel/rdintel-mcp](https://github.com/rdintel/rdintel-mcp) · [Setup guide](https://rdintel.com/mcp/)
 
 ---
 
@@ -142,8 +144,12 @@ go install \
 </td>
 <td width="33%" valign="top">
 
-### MCP server
-Stdio MCP server exposing 48 tools over the rdintel API. Coming to this org.
+### [rdintel-mcp](https://github.com/rdintel/rdintel-mcp)
+MCP server exposing 48 rdintel tools over stdio. Drops into Claude Desktop, Cursor, Windsurf, or any MCP-compatible client.
+
+```sh
+pipx install rdintel-mcp
+```
 
 </td>
 <td width="33%" valign="top">

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-label="rdintel — Agentic threat intelligence">
+  <title>rdintel — Agentic threat intelligence</title>
+
+  <!-- Background -->
+  <rect width="1500" height="500" fill="#0d1017"/>
+
+  <!-- Subtle horizontal rule at top + bottom for structure -->
+  <rect x="0" y="0" width="1500" height="1" fill="#1f2937"/>
+  <rect x="0" y="499" width="1500" height="1" fill="#1f2937"/>
+
+  <!-- Mark on the left: scaled-up chevron + wordmark from slack-app-icon -->
+  <g transform="translate(180 130)">
+    <!-- Up-chevron, cyan, ~2.5x the size from the icon -->
+    <g transform="translate(120 0)" fill="none"
+       stroke="#06b6d4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-72 72 L0 0 L72 72"/>
+    </g>
+
+    <!-- Mark wordmark -->
+    <text x="120" y="225" text-anchor="middle"
+          font-family="Inter, system-ui, sans-serif"
+          font-weight="700" font-size="100" letter-spacing="-3.5" fill="#ffffff">rdintel</text>
+
+    <!-- Cyan baseline rule under wordmark -->
+    <rect x="-22" y="245" width="284" height="6" rx="3" ry="3" fill="#06b6d4"/>
+  </g>
+
+  <!-- Vertical divider -->
+  <rect x="540" y="140" width="1" height="220" fill="#1f2937"/>
+
+  <!-- Right side: tagline + URL -->
+  <g transform="translate(600 0)">
+    <!-- Eyebrow label -->
+    <text x="0" y="190"
+          font-family="Inter, system-ui, sans-serif"
+          font-weight="600" font-size="18" letter-spacing="3" fill="#06b6d4">PLATFORM</text>
+
+    <!-- Tagline -->
+    <text x="0" y="240"
+          font-family="Inter, system-ui, sans-serif"
+          font-weight="700" font-size="44" letter-spacing="-1" fill="#ffffff">Agentic threat intelligence.</text>
+
+    <!-- Subhead -->
+    <text x="0" y="290"
+          font-family="Inter, system-ui, sans-serif"
+          font-weight="400" font-size="22" letter-spacing="-0.2" fill="#94a3b8">API-first, MCP-native CVE intelligence,</text>
+    <text x="0" y="320"
+          font-family="Inter, system-ui, sans-serif"
+          font-weight="400" font-size="22" letter-spacing="-0.2" fill="#94a3b8">exploit tracking, automated detection.</text>
+
+    <!-- URL chip -->
+    <g transform="translate(0 360)">
+      <rect x="0" y="0" width="170" height="36" rx="18" ry="18" fill="none" stroke="#06b6d4" stroke-width="1.5"/>
+      <text x="85" y="24" text-anchor="middle"
+            font-family="Inter, system-ui, sans-serif"
+            font-weight="500" font-size="16" letter-spacing="-0.2" fill="#06b6d4">rdintel.com</text>
+    </g>
+  </g>
+</svg>
